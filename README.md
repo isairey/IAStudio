@@ -67,7 +67,7 @@ La plataforma permite interactuar con capacidades avanzadas de IA mediante una i
 ## 📂 Estructura del Proyecto
 
 ```plaintext
-AI-Studio-App/
+IAStudio/
 │
 ├── src/
 │   ├── components/
@@ -92,13 +92,13 @@ AI-Studio-App/
 ### 1️⃣ Clonar el repositorio
 
 ```bash
-git clone https://github.com/isair/ai-studio-app.git
+git clone https://github.com/isairey/IAStudio.git
 ```
 
 ### 2️⃣ Entrar al proyecto
 
 ```bash
-cd ai-studio-app
+cd IAStudio
 ```
 
 ### 3️⃣ Instalar dependencias
@@ -179,7 +179,7 @@ https://ai.studio/apps/drive/1id7yB4UBAz1tC7PqLYLoJaxq1aBvYbtC
 
 ## 👨‍💻 Desarrollador
 
-### Isai Reyes Peña
+### Isai Reyes
 
 **Full Stack Developer**
 
@@ -206,6 +206,6 @@ Este proyecto es de código abierto y puede utilizarse con fines educativos, per
 
 ⭐ Si te gusta este proyecto, considera darle una estrella en GitHub.
 
-**Desarrollado por Isai Reyes Peña**
+**Desarrollado por Isai Reyes**
 
 </div>
